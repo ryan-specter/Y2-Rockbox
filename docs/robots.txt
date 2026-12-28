@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://y1-community.github.io/rockbox-vpod/sitemap.xml
+Sitemap: https://ryan-specter.github.io/Y2-Rockbox/sitemap.xml
